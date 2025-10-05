@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MXFINANCE Website</title>
+    <link rel="stylesheet" href="Assets/css/style.css" />
+    <link rel="stylesheet" href="Assets/css/all.min.css" />
+  </head>
+  <body>
+    <!-- Hamburger Button -->
+    <div id="hamburger-btn">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <!-- Sidebar -->
+    <aside id="sidebar">
+      <div class="sidebar-logo">
+        <h2><span>MX</span>FINANCE</h2>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a href="#"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+        <a href="#"><i class="far fa-file-alt"></i> Invoices</a>
+        <a href="#"><i class="fas fa-store"></i> Shops</a>
+        <a href="#"><i class="fas fa-receipt"></i> Receipts</a>
+        <a href="#"><i class="far fa-comment-dots"></i> Chat</a>
+        <a href="#"><i class="far fa-credit-card"></i> Payments</a>
+      </nav>
+
+      <div class="sidebar-feature">
+        <p>
+          New features available! Check out the new dashboard view. Dismiss
+          <a href="#">What's new?</a>
+        </p>
+      </div>
+
+      <div class="sidebar-settings">
+        <a href="#"><i class="far fa-user"></i> Profile</a>
+        <a href="#"><i class="fas fa-sliders-h"></i> Settings</a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main id="content">
+      <nav id="navbar">
+        <div class="navbar-intro">
+          <h2 class="navbar-greeting">Hello, Brain</h2>
+          <p class="navbar-subtitle">
+            Your current sales summary and activity.
+          </p>
+        </div>
+        <div class="navbar-links">
+          <a href="#" class="navbar-link">
+            <i class="fa-solid fa-signal"></i> Graphical View
+          </a>
+          <a href="#" class="navbar-link">
+            <i class="fa-solid fa-arrow-trend-up"></i> Trends
+          </a>
+        </div>
+      </nav>
+
+      <!-- Info Cards -->
+      <section id="content-frame">
+        <div class="info-card">
+          <a href="#" class="btn-green">10%</a>
+          <span>Today's revenue</span>
+          <p>KES 2,837.90</p>
+        </div>
+        <div class="info-card">
+          <a href="#" class="btn-red">6%</a>
+          <span>Today's expenses</span>
+          <p>KES 25,938.86</p>
+        </div>
+        <div class="info-card">
+          <a href="#" class="btn-dark">2 New</a>
+          <span>Overdue Invoices</span>
+          <p>KES 6,947.00</p>
+        </div>
+        <div class="info-card">
+          <a href="#" class="btn-dark">9 New</a>
+          <span>Upcoming Payments</span>
+          <p>KES 6,947.00</p>
+        </div>
+      </section>
+
+      <!-- Boards -->
+      <section class="boards-container">
+        <div class="board">
+          <h1>Invoices</h1>
+          <span
+            >This data is reported once at 07:00hrs local time every day</span
+          >
+          <table>
+            <tr>
+              <td>INV-U7260</td>
+              <td class="status-paid">Paid</td>
+              <td class="label">Bima Traders.</td>
+              <td class="action">Activity</td>
+              <td class="download">Download</td>
+            </tr>
+            <tr>
+              <td>INV-U7261</td>
+              <td class="status-paid">Paid</td>
+              <td class="label">Meta Corp.</td>
+              <td class="action">Activity</td>
+              <td class="download">Download</td>
+            </tr>
+            <tr>
+              <td>INV-U7262</td>
+              <td class="status-paid">Paid</td>
+              <td class="label">Maxfter Inc.</td>
+              <td class="action">Activity</td>
+              <td class="download">Download</td>
+            </tr>
+            <tr>
+              <td>INV-U7263</td>
+              <td class="status-paid">Paid</td>
+              <td class="label">LinkedIn Inc.</td>
+              <td class="action">Activity</td>
+              <td class="download">Download</td>
+            </tr>
+            <tr>
+              <td>INV-U7264</td>
+              <td class="status-paid">Paid</td>
+              <td class="label">NVIDIA</td>
+              <td class="action">Activity</td>
+              <td class="download">Download</td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="board">
+          <h1>Recent Transactions</h1>
+          <span>Updated 20 mins ago</span>
+          <table>
+            <tr>
+              <td>Bima Traders</td>
+              <td>Saturday 1:00pm</td>
+            </tr>
+            <tr>
+              <td>Meta Corp</td>
+              <td>Wednesday 2:34pm</td>
+            </tr>
+            <tr>
+              <td>Maxfter Inc.</td>
+              <td>Thursday 3:55pm</td>
+            </tr>
+            <tr>
+              <td>LinkedIn Inc.</td>
+              <td>Saturday 6:00pm</td>
+            </tr>
+            <tr>
+              <td>NVIDIA</td>
+              <td>Thursday 6:00pm</td>
+            </tr>
+          </table>
+        </div>
+      </section>
+    </main>
+    <script src="Assets/js/main.js"></script>
+  </body>
+</html>

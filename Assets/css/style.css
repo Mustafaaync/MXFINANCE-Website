@@ -1,0 +1,252 @@
+/* ================== RESET ================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+/* ================== HAMBURGER BUTTON ================== */
+#hamburger-btn {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  color: #074d41;
+  background-color: #074d41;
+  font-size: 12px;
+  padding: 10px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  z-index: 1001;
+}
+#hamburger-btn:hover {
+  color: #e5f8f2;
+  background-color: #0a6b55;
+}
+
+/* ================== SIDEBAR ================== */
+#sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 250px;
+  height: 100%;
+  background-color: #083830;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease;
+  z-index: 1000;
+}
+#sidebar.closed {
+  transform: translateX(-250px);
+}
+
+/* Sidebar Logo */
+.sidebar-logo {
+  padding: 20px;
+  text-align: center;
+}
+.sidebar-logo h2 span {
+  color: #bfdb38;
+}
+
+/* Sidebar Menu + Settings */
+.sidebar-menu a,
+.sidebar-settings a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  padding: 15px 20px;
+  transition: background 0.2s;
+}
+.sidebar-menu a:hover,
+.sidebar-settings a:hover {
+  background-color: #074d41;
+}
+.sidebar-menu a i,
+.sidebar-settings a i {
+  margin-right: 10px;
+}
+
+/* Sidebar Feature */
+.sidebar-feature {
+  background-color: #074d41;
+  margin: 10px 20px;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.sidebar-feature a {
+  color: #bfdb38;
+  text-decoration: none;
+  margin-left: 5px;
+}
+.sidebar-feature a:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* ================== CONTENT ================== */
+#content {
+  margin-left: 250px;
+  padding: 20px;
+  transition: margin-left 0.3s ease;
+}
+#sidebar.closed + #content {
+  margin-left: 2.1rem;
+}
+
+/* ================== NAVBAR ================== */
+#navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 36px;
+  width: 100%;
+  align-items: center;
+  background-color: #f0f6f6;
+}
+.navbar-links .navbar-link {
+  color: #475467;
+  background-color: white;
+  border: 1px solid white;
+  padding: 8px 16px;
+  text-decoration: none;
+  margin-right: 8px;
+}
+.navbar-links .navbar-link i {
+  padding-right: 10px;
+}
+.navbar-links .navbar-link:hover {
+  color: #074d41;
+  text-decoration: underline;
+}
+
+/* ================== CONTENT FRAME ================== */
+#content-frame {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 1.2rem;
+  
+}
+.info-card {
+  width: 230px;
+  height: 140px;
+  background-color: white;
+  padding-top: 10px;
+}
+.info-card span {
+  display: block;
+  margin-top: 8px;
+  margin-left: 10px;
+  color: #475467;
+}
+.info-card p {
+  font-size: 30px;
+  margin-left: 10px;
+  color: #083830;
+}
+.info-card a {
+  display: inline-block;
+  height: 24px;
+  border-radius: 20px;
+  padding: 2px 10px 2px 8px;
+  margin-left: 10px;
+  text-decoration: none;
+}
+
+/* Info Card Button Variants */
+.btn-green {
+  background-color: #bfdb38;
+}
+.btn-red {
+  background-color: red;
+  color: white;
+}
+.btn-dark {
+  background-color: #083830;
+  color: white;
+}
+
+/* ================== BOARDS ================== */
+.boards-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 2.2rem;
+}
+.board h1 {
+  margin-bottom: 9px;
+  color: #083830;
+}
+.board span {
+  color: #083830;
+}
+.board table td {
+  padding: 20px;
+  margin-top: 8px;
+}
+.board .status-paid {
+  color: #2b7a0b;
+  font-size: 14px;
+}
+.board .action {
+  color: #475467;
+  font-size: 14px;
+  font-weight: bold;
+}
+.board .label {
+  color: #475467;
+}
+.board .download {
+  color: #2b7a0b;
+  font-weight: bolder;
+  cursor: pointer;
+}
+.board .download:hover {
+  text-decoration: underline;
+}
+
+/* ================== RESPONSIVE ================== */
+@media (max-width: 768px) {
+  #content-frame {
+    flex-direction: column;
+    align-items: center;
+  }
+  .boards-container {
+    flex-direction: column;
+    padding: 0;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  #sidebar {
+    transform: translateX(-250px);
+  }
+  #sidebar.open {
+    transform: translateX(0);
+  }
+  #content {
+    margin-left: 2.1rem;
+  }
+  #sidebar.open + #content {
+    margin-left: 250px;
+  }
+}
+@media (max-width: 742px) {
+  #navbar {
+    flex-direction: column;
+  }
+  #navbar h2,
+  p {
+    padding: 10px;
+  }
+  .navbar-links {
+    flex-direction: column;
+    display: flex;
+    padding: 0 1.2rem;
+    width: 100%;
+  }
+}
